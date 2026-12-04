@@ -56,7 +56,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file]([01-Java-Basics](https://github.com/nandam-creator/foop-portfolio/tree/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)))
+- **My best program here:** [Samal Day Trip Budget (Hard)](https://github.com/nandam-creator/foop-portfolio/tree/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)))
 
 ### Topic 2: Control Structures
 - **What I learned:** ...
