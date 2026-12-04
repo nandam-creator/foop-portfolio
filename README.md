@@ -1,6 +1,6 @@
 # Nathan P. Andam: FOOP Portfolio
 
-> One short line about you. Example: Grade 12 Pre-CS learner who likes solving problems with Java.
+Hello! I'm a Grade 12 Pre-CS learner who can't accept my code not running correctly
 
 **School:** Ateneo de Davao University Senior High School
 **Course:** Fundamentals of Object-Oriented Programming (Java)
