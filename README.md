@@ -59,7 +59,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to control the flow of a program using if-else and switch so it can respond differently based on user input. I also learned how loops and nested loops work to repeat actions efficiently, even though tracing nested loops takes extra focus.
-- **What was hard, and what helped:**During the PE Workout Counter activity, I was still struggling with basic loops, so figuring out how to put a loop inside a loop for the sets and reps felt overwhelming at first. Breaking it down and testing with small numbers helped me see how the inner loop worked inside the outer loop until it finally clicked.
+- **What was hard, and what helped:** During the PE Workout Counter activity, I was still struggling with basic loops, so figuring out how to put a loop inside a loop for the sets and reps felt overwhelming at first. Breaking it down and testing with small numbers helped me see how the inner loop worked inside the outer loop until it finally clicked.
 - **My best program here:** [PT1](https://github.com/nandam-creator/foop-portfolio/tree/main/02-Control-Structures/PT%201%20FOOP)
 
 ### Topic 3: Methods and Arrays
