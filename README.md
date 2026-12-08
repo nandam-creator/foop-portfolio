@@ -82,7 +82,6 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
 Yes, I am more sure now about pursuing CS or IT, and no, I haven't considered any other course. Writing code turned out to be way more fun and exciting than I expected, it feels like solving puzzles where you get to create working programs out of your own logic, and that excitement confirmed that I'm on the right path.
 
 
