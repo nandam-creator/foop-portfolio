@@ -69,8 +69,8 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how to organize code around real-world concepts using classes as blueprints and objects as instances, along with constructors to initialize their data. I also learned how encapsulation keeps sensitive data safe inside a class using private fields and getter/setter methods.
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **What was hard, and what helped:** For the CoopItem activity, getting used to splitting the code into two classes and using this, constructors, and getters/setters for encapsulation took some adjustment. Building the CoopItem blueprint first before connecting it to Scanner inputs in the main class made the whole flow much easier to understand.
+- **My best program here:** [School Coop item]([04-Classes-and-Objects](https://github.com/nandam-creator/foop-portfolio/tree/main/04-Classes-and-Objects/School%20Coop%20Item))
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned how to pass down properties and behaviors from a parent class to a child class using extends and super so I don't have to rewrite code. I also learned how method overriding lets a subclass replace a parent's method with its own specific version.
