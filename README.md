@@ -38,11 +38,10 @@ Hi! I'm **Nathan**. In two or three sentences, tell the reader who you are and w
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was ...
-Now, programming for me is ...
+Before this strand, I thought programming was just memorizing hundreds of complicated codes and commands. Now, programming for me is like learning a new language to give clear instructions to a computer, where understanding how things work matters way more than memorizing.
 
 ### The program I'm proudest of
-...
+[E-Wallet]()
 
 ### The program that almost made me give up
 ...
