@@ -41,7 +41,7 @@ Hi! I'm **Nathan**. In two or three sentences, tell the reader who you are and w
 Before this strand, I thought programming was just memorizing hundreds of complicated codes and commands. Now, programming for me is like learning a new language to give clear instructions to a computer, where understanding how things work matters way more than memorizing.
 
 ### The program I'm proudest of
-[E-Wallet](https://github.com/nandam-creator/foop-portfolio/tree/main/02-Control-Structures/Looping%20Statements%20(For%2C%20While%2C%20Do%20While)/E-Wallet%20Program)
+[PT 1](https://github.com/nandam-creator/foop-portfolio/tree/main/02-Control-Structures/Looping%20Statements%20(For%2C%20While%2C%20Do%20While)/E-Wallet%20Program)
 
 ### The program that almost made me give up
 [Coop Item Inheritance](https://github.com/nandam-creator/foop-portfolio/tree/main/05-Inheritance/School%20Coop%20Item%20(Inheritance))
