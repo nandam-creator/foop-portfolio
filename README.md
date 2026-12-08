@@ -58,7 +58,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 - **My best program here:** [Samal Day Trip Budget (Hard)](https://github.com/nandam-creator/foop-portfolio/tree/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard))
 
 ### Topic 2: Control Structures
-- **What I learned:** 
+- **What I learned:** I learned how to control the flow of a program using if-else and switch so it can respond differently based on user input. I also learned how loops and nested loops work to repeat actions efficiently, even though tracing nested loops takes extra focus.
 - **What was hard, and what helped:** (name the exact activity)
 - **My best program here:** [link to the file](02-Control-Structures)
 
