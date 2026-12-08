@@ -41,7 +41,7 @@ Hi! I'm **Nathan**. In two or three sentences, tell the reader who you are and w
 Before this strand, I thought programming was just memorizing hundreds of complicated codes and commands. Now, programming for me is like learning a new language to give clear instructions to a computer, where understanding how things work matters way more than memorizing.
 
 ### The program I'm proudest of
-[PT 1](https://github.com/nandam-creator/foop-portfolio/tree/main/02-Control-Structures/Looping%20Statements%20(For%2C%20While%2C%20Do%20While)/E-Wallet%20Program)
+[PT 1](https://github.com/nandam-creator/foop-portfolio/tree/main/02-Control-Structures/PT%201%20FOOP)
 
 ### The program that almost made me give up
 [Coop Item Inheritance](https://github.com/nandam-creator/foop-portfolio/tree/main/05-Inheritance/School%20Coop%20Item%20(Inheritance))
@@ -60,7 +60,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to control the flow of a program using if-else and switch so it can respond differently based on user input. I also learned how loops and nested loops work to repeat actions efficiently, even though tracing nested loops takes extra focus.
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](02-Control-Structures)
+- **My best program here:** [PT1](https://github.com/nandam-creator/foop-portfolio/tree/main/02-Control-Structures/PT%201%20FOOP)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to group reusable code into methods to keep my programs clean and organized. I also learned how to store and access lists of data using one-dimensional arrays, making sure to remember that array indexing always starts at 0.
