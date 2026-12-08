@@ -63,17 +63,17 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 - **My best program here:** [link to the file](02-Control-Structures)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** ...
+- **What I learned:** I learned how to group reusable code into methods to keep my programs clean and organized. I also learned how to store and access lists of data using one-dimensional arrays, making sure to remember that array indexing always starts at 0.
 - **What was hard, and what helped:** (name the exact activity)
 - **My best program here:** [link to the file](03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
+- **What I learned:** I learned how to organize code around real-world concepts using classes as blueprints and objects as instances, along with constructors to initialize their data. I also learned how encapsulation keeps sensitive data safe inside a class using private fields and getter/setter methods.
 - **What was hard, and what helped:** (name the exact activity)
 - **My best program here:** [link to the file](04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
+- **What I learned:** I learned how to pass down properties and behaviors from a parent class to a child class using extends and super so I don't have to rewrite code. I also learned how method overriding lets a subclass replace a parent's method with its own specific version.
 - **What was hard, and what helped:** (name the exact activity)
 - **My best program here:** [link to the file](05-Inheritance)
 
@@ -83,9 +83,8 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 
 ### Did Pre-CS help me choose my college course?
 Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-...
+Yes, I am more sure now about pursuing CS or IT, and no, I haven't considered any other course. Writing code turned out to be way more fun and exciting than I expected, it feels like solving puzzles where you get to create working programs out of your own logic, and that excitement confirmed that I'm on the right path.
 
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-...
+Don’t stress about keeping up with everyone else—learn at your own pace. Skip pure memorization, focus on understanding how the code works, and you’ll get the hang of it naturally.
