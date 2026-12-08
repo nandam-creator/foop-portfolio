@@ -75,7 +75,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 5: Inheritance
 - **What I learned:** I learned how to pass down properties and behaviors from a parent class to a child class using extends and super so I don't have to rewrite code. I also learned how method overriding lets a subclass replace a parent's method with its own specific version.
 - **What was hard, and what helped:** For the School Coop Item(Inheritance) I had a difficult time deciding what code to write since this activity was the first one not utilizing the main method, but thanks to the guide given on where I could start the rest of the process went pretty smooth.
-- **My best program here:** [link to the file](05-Inheritance)
+- **My best program here:** [School Coop Item (Inheritance)](https://github.com/nandam-creator/foop-portfolio/tree/main/05-Inheritance/School%20Coop%20Item%20(Inheritance))
 
 ---
 
