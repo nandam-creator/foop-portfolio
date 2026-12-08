@@ -65,16 +65,16 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to group reusable code into methods to keep my programs clean and organized. I also learned how to store and access lists of data using one-dimensional arrays, making sure to remember that array indexing always starts at 0.
 - **What was hard, and what helped:** The Grade Classification was a bit difficult considering that I had to factor in that the length of the array must be an input from the user, while also needing me to compare each value to display the amount of pass and failed, but planning out the logic and taking it one at a time definitely helped me not to get overwhelmed.
-- **My best program here:** [Grade Classificiation]([https://github.com/nandam-creator/foop-portfolio/tree/main/03-Methods-and-Arrays/Hands-On%20Activity](https://github.com/nandam-creator/foop-portfolio/tree/main/03-Methods-and-Arrays/Grade%20Classificiation))
+- **My best program here:** [Grade Classificiation]((https://github.com/nandam-creator/foop-portfolio/tree/main/03-Methods-and-Arrays/Grade%20Classificiation))
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how to organize code around real-world concepts using classes as blueprints and objects as instances, along with constructors to initialize their data. I also learned how encapsulation keeps sensitive data safe inside a class using private fields and getter/setter methods.
 - **What was hard, and what helped:** For the School Coop Item activity, getting used to splitting the code into two classes and using this, constructors, and getters/setters for encapsulation took some adjustment. Building the CoopItem blueprint first before connecting it to Scanner inputs in the main class made the whole flow much easier to understand.
-- **My best program here:** [School Coop Item]([04-Classes-and-Objects](https://github.com/nandam-creator/foop-portfolio/tree/main/04-Classes-and-Objects/School%20Coop%20Item))
+- **My best program here:** [School Coop Item]((https://github.com/nandam-creator/foop-portfolio/tree/main/04-Classes-and-Objects/School%20Coop%20Item))
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned how to pass down properties and behaviors from a parent class to a child class using extends and super so I don't have to rewrite code. I also learned how method overriding lets a subclass replace a parent's method with its own specific version.
-- **What was hard, and what helped:** (name the exact activity)
+- **What was hard, and what helped:** For the School Coop Item(Inheritance) I had a difficult time deciding what code to write since this activity was the first one not utilizing the main method, but thanks to the guide given on where I could start the rest of the process went pretty smooth.
 - **My best program here:** [link to the file](05-Inheritance)
 
 ---
