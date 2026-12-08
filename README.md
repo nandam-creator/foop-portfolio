@@ -55,7 +55,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned:** I learned the basics of Java, including how to use different data types, accept user input with Scanner, and display formatted output using print, println, and printf. Most importantly, I learned that small details like semicolons and proper capitalization matter a lot in avoiding errors.
 - **What was hard, and what helped:** The Samal Day Trip Budget was the hardest activity since it makes use of all the topics discussed and apply them to the scenario, it helped when I broke down each function 1 by 1 rather than solving it as a whole immediately. 
-- **My best program here:** [Samal Day Trip Budget (Hard)](https://github.com/nandam-creator/foop-portfolio/tree/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)))
+- **My best program here:** [Samal Day Trip Budget (Hard)](https://github.com/nandam-creator/foop-portfolio/tree/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard))
 
 ### Topic 2: Control Structures
 - **What I learned:** 
