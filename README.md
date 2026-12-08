@@ -44,7 +44,7 @@ Before this strand, I thought programming was just memorizing hundreds of compli
 [E-Wallet](https://github.com/nandam-creator/foop-portfolio/tree/main/02-Control-Structures/Looping%20Statements%20(For%2C%20While%2C%20Do%20While)/E-Wallet%20Program)
 
 ### The program that almost made me give up
-...
+[Coop Item Inheritance]()
 
 ---
 
