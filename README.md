@@ -10,7 +10,7 @@ Hello! I'm a Grade 12 Pre-CS learner who can't accept my code not running correc
 
 ## About Me
 
-Hi! I'm **Nathan**. In two or three sentences, tell the reader who you are and what you hope to take in college.
+Hi! I'm **Nathan**. I went into this pathway with no coding experience, but it did not discourage me to strive and learn from the ground up. I'm hoping to take IT/CS but haven't decided on what final course I'll take.
 
 ---
 
