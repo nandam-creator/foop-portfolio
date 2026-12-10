@@ -50,8 +50,6 @@ Before this strand, I thought programming was just memorizing hundreds of compli
 
 ## What I Learned in Each Topic
 
-Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
-
 ### Topic 1: Java Basics
 - **What I learned:** I learned the basics of Java, including how to use different data types, accept user input with Scanner, and display formatted output using print, println, and printf. Most importantly, I learned that small details like semicolons and proper capitalization matter a lot in avoiding errors.
 - **What was hard, and what helped:** The Samal Day Trip Budget was the hardest activity since it makes use of all the topics discussed and apply them to the scenario, it helped when I broke down each function 1 by 1 rather than solving it as a whole immediately. 
@@ -65,7 +63,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to group reusable code into methods to keep my programs clean and organized. I also learned how to store and access lists of data using one-dimensional arrays, making sure to remember that array indexing always starts at 0.
 - **What was hard, and what helped:** The Grade Classification was a bit difficult considering that I had to factor in that the length of the array must be an input from the user, while also needing me to compare each value to display the amount of pass and failed, but planning out the logic and taking it one at a time definitely helped me not to get overwhelmed.
-- **My best program here:** [Grade Classificiation](https://github.com/nandam-creator/foop-portfolio/tree/main/03-Methods-and-Arrays/Grade%20Classificiation)
+- **My best program here:** [Grade Classification](https://github.com/nandam-creator/foop-portfolio/tree/main/03-Methods-and-Arrays/Grade%20Classificiation)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how to organize code around real-world concepts using classes as blueprints and objects as instances, along with constructors to initialize their data. I also learned how encapsulation keeps sensitive data safe inside a class using private fields and getter/setter methods.
