@@ -1,6 +1,6 @@
 # Nathan P. Andam: FOOP Portfolio
 
-Hello! I'm a Grade 12 Pre-CS learner who can't accept my code not running correctly
+Hello! I'm a Grade 12 Pre-CS learner who can't accept my code not running correctly.
 
 **School:** Ateneo de Davao University Senior High School
 **Course:** Fundamentals of Object-Oriented Programming (Java)
